@@ -1,0 +1,44 @@
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+*.secret
+
+# Video, audio, and image files (keep media out of git)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.gif
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.tiff
+*.wav
+*.mp3
+*.aac
+*.flac
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
